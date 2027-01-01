@@ -52,15 +52,15 @@
   "Маски": [
     {
       "title": "Череп",
-      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/skull/scull.png"
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/mask/scull.png"
     },
     {
       "title": "Venom",
-      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/skull/venom.png"
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/mask/venom.png"
     },
     {
       "title": "Anonymous",
-      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/skull/Anonymous.png"
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/mask/Anonymous.png"
     }
   ],
   "Иероглифы": [
