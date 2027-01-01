@@ -3,12 +3,12 @@
     "id": "1",
     "title": "Марин Катагава",
     "category": "Аниме",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_ur/marin2.png"
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_ur/marin2.webp"
   },
   {
     "id": "2",
     "title": "Новогодняя Марин Катагава",
     "category": "Аниме",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/marin1.png"
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/marin1.webp"
   }
 ]
