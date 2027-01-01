@@ -10,5 +10,23 @@
     "title": "Новогодняя Марин Катагава",
     "category": "Аниме",
     "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/marin1.webp"
+  },
+  {
+    "id": "3",
+    "title": "Кровавая Бабочка",
+    "category": "Аниме",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/pngwing.com.png"
+  },
+  {
+    "id": "4",
+    "title": "Сибуя Рин",
+    "category": "Аниие",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/вpngwing.comq.png"
+  },
+  {
+    "id": "5",
+    "title": "Красивадзаки Сэна",
+    "category": "Аниме",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/w.png"
   }
 ]
