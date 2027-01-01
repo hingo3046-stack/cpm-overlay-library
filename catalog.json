@@ -1,98 +1,36 @@
-[
-  {
-    "id": "1",
-    "title": "Марин Катагава",
-    "category": "Аниме",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/marin2.webp"
-  },
-  {
-    "id": "2",
-    "title": "Новогодняя Марин Катагава",
-    "category": "Аниме",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/marin1.webp"
-  },
-  {
-    "id": "3",
-    "title": "Кровавая Бабочка",
-    "category": "Аниме",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/pngwing.com.png"
-  },
-  {
-    "id": "4",
-    "title": "Сибуя Рин",
-    "category": "Аниме",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/pngwing.comq.png"
-  },
-  {
-    "id": "5",
-    "title": "Красивадзаки Сэна",
-    "category": "Аниме",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/w.png"
-  },
-  {
-    "id": "6",
-    "title": "Monster Energy",
-    "category": "Бренды",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/g.png"
-  },
-  {
-    "id": "7",
-    "title": "Red Bull",
-    "category": "Бренды",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/gn.png"
-  },
-  {
-    "id": "8",
-    "title": "NIKE",
-    "category": "Бренды",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/db.png"
-  },
-  {
-    "id": "9",
-    "title": "Adidas",
-    "category": "Бренды",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/gj.png"
-  },
-  {
-    "id": "10",
-    "title": "Drift King",
-    "category": "Стикеры",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/fk.png"
-  },
-  {
-    "id": "11",
-    "title": "Wakaba",
-    "category": "Стикеры",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/eh.png"
-  },
-  {
-    "id": "12",
-    "title": "Череп",
-    "category": "Маски",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/el.png"
-  },
-  {
-    "id": "13",
-    "title": "Venom",
-    "category": "Маски",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/dh.png"
-  },
-  {
-    "id": "14",
-    "title": "Anonymous",
-    "category": "Маски",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/rn.png"
-  },
-  {
-    "id": "15",
-    "title": "Любовь",
-    "category": "Иероглифы",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/kf.png"
-  },
-  {
-    "id": "16",
-    "title": "Огонь",
-    "category": "Иероглифы",
-    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/Ch.png"
-  }
-]
+{
+  "Аниме": [
+    {
+      "title": "Марин Китагава",
+      "image_url": ""
+    },
+    {
+      "title": "Новогодняя Марин Катагава",
+      "image_url": ""
+    }
+  ],
+  "Бренды": [
+    {
+      "title": "Monster Energy",
+      "image_url": ""
+    }
+  ],
+  "Стикеры": [
+    {
+      "title": "Wakaba",
+      "image_url": ""
+    }
+  ],
+  "Маски": [
+    {
+      "title": "Череп",
+      "image_url": ""
+    }
+  ],
+  "Иероглифы": [
+    {
+      "title": "Любовь",
+      "image_url": ""
+    }
+  ]
+}
