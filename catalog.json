@@ -7,30 +7,70 @@
     {
       "title": "Новогодняя Марин Катагава",
       "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/anime/marin1.webp"
+    },
+    {
+      "title": "Кровавая Бабочка",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/anime/Blood_Butterfly.png"
+    },
+    {
+      "title": "Сибуя Рин",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/anime/Subia_Rin.png"
+    },
+    {
+      "title": "Красивадзаки Сэна",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/anime/Kashiwazaki_Sena.png"
     }
   ],
   "Бренды": [
     {
       "title": "Monster Energy",
-      "image_url": ""
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/brands/monster.png"
+    },
+    {
+      "title": "Red Bull",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/brands/red_bull.png"
+    },
+    {
+      "title": "NIKE",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/brands/NIKE.png"
+    },
+    {
+      "title": "Adidas",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/brands/Adidas.png"
     }
   ],
   "Стикеры": [
     {
       "title": "Wakaba",
-      "image_url": ""
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/stickers/Wakaba.png"
+    },
+    {
+      "title": "Drift King",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/stickers/Drift_King.png"
     }
   ],
   "Маски": [
     {
       "title": "Череп",
-      "image_url": ""
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/skull/scull.png"
+    },
+    {
+      "title": "Venom",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/skull/venom.png"
+    },
+    {
+      "title": "Anonymous",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/skull/Anonymous.png"
     }
   ],
   "Иероглифы": [
     {
       "title": "Любовь",
-      "image_url": ""
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/kanji/love.png"
+    },
+    {
+      "title": "Огонь",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/kanji/fire.png"
     }
   ]
 }
