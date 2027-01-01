@@ -82,5 +82,17 @@
     "title": "Anonymous",
     "category": "Маски",
     "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/rn.png"
+  },
+  {
+    "id": "15",
+    "title": "Любовь",
+    "category": "Иероглифы",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/kf.png"
+  },
+  {
+    "id": "16",
+    "title": "Огонь",
+    "category": "Иероглифы",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/Ch.png"
   }
 ]
