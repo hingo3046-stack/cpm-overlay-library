@@ -64,5 +64,23 @@
     "title": "Wakaba",
     "category": "Стикеры",
     "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/eh.png"
+  },
+  {
+    "id": "12",
+    "title": "Череп",
+    "category": "Маски",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/el.png"
+  },
+  {
+    "id": "13",
+    "title": "Venom",
+    "category": "Маски",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/dh.png"
+  },
+  {
+    "id": "14",
+    "title": "Anonymous",
+    "category": "Маски",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/rn.png"
   }
 ]
