@@ -28,5 +28,29 @@
     "title": "Красивадзаки Сэна",
     "category": "Аниме",
     "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/w.png"
+  },
+  {
+    "id": "6",
+    "title": "Monster Energy",
+    "category": "Бренды",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/g.png"
+  },
+  {
+    "id": "7",
+    "title": "Red Bull",
+    "category": "Бренды",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/gn.png"
+  },
+  {
+    "id": "8",
+    "title": "NIKE",
+    "category": "Бренды",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/db.png"
+  },
+  {
+    "id": "9",
+    "title": "Adidas",
+    "category": "Бренды",
+    "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/gj.png"
   }
 ]
