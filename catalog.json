@@ -19,6 +19,14 @@
     {
       "title": "Красивадзаки Сэна",
       "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/anime/Kashiwazaki_Sena.png"
+    },
+    {
+      "title": "Kashiwada-san",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/anime/Kashiwada-san.wabp"
+    },
+    {
+      "title": "Asuka Langley Soryu",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/anime/Asuka-Langley-Soryu.wabp"
     }
   ],
   "Бренды": [
@@ -61,6 +69,10 @@
     {
       "title": "Anonymous",
       "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/mask/Anonymous.png"
+    },
+    {
+      "title": "паук-череп",
+      "image_url": "https://raw.githubusercontent.com/hingo3046-stack/cpm-overlay-library/refs/heads/main/image_url/mask/spider-scull.png"
     }
   ],
   "Иероглифы": [
